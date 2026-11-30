@@ -1,0 +1,18 @@
+,emergency,elective
+Admissions,157,31
+Patients,83,27
+Admissions starting in ED,109,0
+Admissions starting in Discharge Lounge,0,25
+"Care units visited, all",27,18
+"Care units visited, inpatient only",26,17
+"Network nodes, all",25,16
+"Network nodes, inpatient only",24,12
+"Transfers, all",283,54
+"Transfers, inpatient only",175,29
+"Network edges, all",115,31
+"Network edges, inpatient only",94,19
+"Age, median [IQR]",62 [52-74],64 [58-70]
+"Female, n (%)",75 (48%),13 (42%)
+"Length of stay (days), median [IQR]",5.8 [3.3-10.0],5.7 [4.3-7.3]
+"Diagnoses, median [IQR]",16 [10-25],10 [7-16]
+"In-hospital death, n (%)",12 (8%),0 (0%)
